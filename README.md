@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Ishankuukey/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0053-maximum-subarray](https://github.com/Ishankuukey/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Ishankuukey/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Ishankuukey/Leetcode/tree/master/0229-majority-element-ii) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Ishankuukey/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Ishankuukey/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Binary Search
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Ishankuukey/Leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Ishankuukey/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Ishankuukey/Leetcode/tree/master/0229-majority-element-ii) |
 ## Math
 |  |
 | ------- |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/Ishankuukey/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Ishankuukey/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Ishankuukey/Leetcode/tree/master/0229-majority-element-ii) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Ishankuukey/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Prefix Sum
 |  |
@@ -98,10 +101,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ishankuukey/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Ishankuukey/Leetcode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ishankuukey/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Ishankuukey/Leetcode/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
