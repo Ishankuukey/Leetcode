@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Ishankuukey/Leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Ishankuukey/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Ishankuukey/Leetcode/tree/master/0229-majority-element-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ishankuukey/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Ishankuukey/Leetcode/tree/master/0058-length-of-last-word) |
 | [0415-add-strings](https://github.com/Ishankuukey/Leetcode/tree/master/0415-add-strings) |
 | [1768-merge-strings-alternately](https://github.com/Ishankuukey/Leetcode/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ishankuukey/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Trie
 |  |
 | ------- |
